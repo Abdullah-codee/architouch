@@ -44,9 +44,9 @@ export default function Navbar({ page, setPage }) {
         className={`z-40 transition-all duration-300 ${
           page === 'home' ? 'fixed top-0 left-0 right-0' : 'sticky top-0'
         } ${
-          overlayHero
-            ? 'bg-gradient-to-b from-[#161511]/80 to-transparent border-b border-white/10'
-            : 'bg-[#faf7f2]/95 backdrop-blur-xl border-b border-[#dfd8cc] shadow-xs'
+            overlayHero
+              ? 'bg-gradient-to-b from-[#161511]/80 to-transparent border-b border-white/10'
+              : 'bg-white/95 backdrop-blur-xl border-b border-[#dfd8cc] shadow-sm'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 lg:h-20 flex items-center justify-between gap-4">
@@ -65,7 +65,7 @@ export default function Navbar({ page, setPage }) {
               <img
                 src={overlayHero ? SITE_INFO.logo : SITE_INFO.logoDark}
                 alt="The Architouch"
-                className={`h-10 sm:h-11 w-auto object-contain ${
+                className={`h-11 sm:h-12 w-auto object-contain ${
                   overlayHero ? 'drop-shadow-[0_1px_6px_rgba(0,0,0,0.45)]' : ''
                 }`}
               />
